@@ -13,3 +13,4 @@ So, record the GoSublime plugin install steps below.
 
 > PS: if you cannot complete the go package install(like `guru`), you should install these packages by yourself(like `go get golang.org/x/tools/cmd/guru`).
 
+Configuration of GoSublime: [here](https://gist.github.com/congjf/19f50aee8879567a176c9e53eb5902d3)
